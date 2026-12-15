@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ติดต่อ & การเดินทาง | Flex Your Abilities</title>
+<meta name="description" content="Flex Your Abilities สตูดิโอพิลาทิสส่วนตัว สุขุมวิท 20 พร้อมพงษ์ Private และ Semi-Private Pilates บน Reformer, Chair, Tower และ Suspension">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@300;400;500;600&family=Sarabun:wght@300;400;500&display=swap" rel="stylesheet">
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { cream:'#FBF7F2', sand:'#EFE6DA', wood:'#C9A27E', wine:'#6F2121', 'wine-deep':'#4E1515', ink:'#2A1A18', 'ink-soft':'#6E5E58' },
+  fontFamily: { sans:['Sarabun','system-ui','sans-serif'], display:['"Bai Jamjuree"','Sarabun','sans-serif'] },
+  maxWidth: { wrap:'1200px' }
+} } }
+</script>
+<style>
+  .tracked{letter-spacing:.32em}
+  .line-in{position:relative}
+  .line-in::after{content:"";position:absolute;left:0;bottom:-6px;height:1px;width:100%;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .5s}
+  .line-in:hover::after{transform:scaleX(1)}
+  .img-zoom img{transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+  .img-zoom:hover img{transform:scale(1.05)}
+  .arc{border-radius:999px 999px 28px 28px}
+  .grain{background-image:radial-gradient(rgba(111,33,33,.06) 1px,transparent 1px);background-size:18px 18px}
+  @media (prefers-reduced-motion:reduce){.img-zoom img{transition:none}}
+</style>
+<link rel="stylesheet" href="demo.css">
+</head>
+<body class="bg-cream text-ink font-sans text-[1.06rem] leading-[1.8] overflow-x-hidden pb-[78px] md:pb-0">
+
+<div class="demo-bar bg-wine-deep text-white text-[.82rem] font-medium py-1.5 px-5 leading-normal flex flex-wrap justify-center md:justify-between text-center md:text-left gap-x-6 md:px-[max(22px,calc((100vw-1200px)/2+22px))] relative z-50">
+  <span>เว็บไซต์ตัวอย่าง · ไม่ใช่เว็บไซต์ทางการของ Flex Your Abilities</span>
+  <span data-expiry>เว็บไซต์นี้จะหมดอายุภายใน <b class="font-semibold" data-countdown>5 วัน 00 ชม. 00 น. 00 วิ</b> · <a class="demo-contact" href="https://uzismas-portfolio.vercel.app/#contact">โปรดติดต่อผู้ดูแล</a></span>
+</div>
+<header class="sticky top-0 z-[60] bg-cream/90 backdrop-blur border-b border-sand">
+  <div class="max-w-wrap mx-auto px-[22px] h-[76px] md:h-[88px] flex items-center justify-between gap-6">
+    <a href="index.html" aria-label="Flex Your Abilities หน้าแรก" class="shrink-0"><img src="assets/logo-mark.png" alt="FLEX your abilities" class="h-[50px] md:h-[60px] w-auto"></a>
+    <nav class="hidden md:flex gap-9 font-display text-[.98rem]" aria-label="เมนูหลัก"><a href="index.html" class="line-in text-ink-soft hover:text-wine transition-colors">หน้าแรก</a><a href="services.html" class="line-in text-ink-soft hover:text-wine transition-colors">คลาส & ราคา</a><a href="contact.html" aria-current="page" class="text-wine font-medium border-b border-wine pb-1">ติดต่อ & การเดินทาง</a></nav>
+    <a href="tel:0863158211" class="hidden md:inline-flex items-center gap-2 h-[48px] px-7 rounded-full bg-wine hover:bg-wine-deep text-white font-display font-medium transition-colors"><iconify-icon icon="lucide:phone" class="text-lg"></iconify-icon>จองเซสชัน</a>
+    <button class="burger md:hidden w-[44px] h-[44px] grid place-items-center rounded-full border border-sand text-wine" aria-label="เปิดเมนู" aria-expanded="false"><iconify-icon icon="lucide:menu" class="text-xl"></iconify-icon></button>
+  </div>
+</header>
+<nav class="drawer" aria-label="เมนูมือถือ"><a href="index.html">หน้าแรก</a><a href="services.html">คลาส & ราคา</a><a href="contact.html" aria-current="page">ติดต่อ & การเดินทาง</a><a href="tel:0863158211">โทร 086-315-8211</a></nav>
+<main>
+<section class="relative bg-wine text-white overflow-hidden">
+  <div class="absolute inset-0 opacity-[.07]" style="background-image:radial-gradient(#fff 1px,transparent 1px);background-size:20px 20px"></div>
+  <div class="relative max-w-wrap mx-auto px-[22px] grid md:grid-cols-[1.1fr_1fr] gap-10 items-center py-16 md:py-20">
+    <div><p class="font-display text-[.78rem] tracked uppercase text-wood mb-4">Visit the studio</p><h1 class="font-display font-light text-[clamp(2.4rem,5.2vw,4rem)] leading-[1.15] mb-5">ติดต่อ & การเดินทาง</h1><p class="text-[#EBD3CC] text-[1.1rem] max-w-[48ch]">47 ซอยสุขุมวิท 20 ในอาคาร GM Service Apartment ใกล้ BTS พร้อมพงษ์และอโศก</p></div>
+    <div class="arc overflow-hidden aspect-[16/10] md:aspect-[4/3]"><img src="assets/suspension.jpg" alt="" class="w-full h-full object-cover" style="object-position:60% 40%"></div>
+  </div>
+</section>
+<section class="py-20 md:py-24">
+  <div class="max-w-wrap mx-auto px-[22px] grid md:grid-cols-3 gap-5">
+    <div class="reveal rounded-[28px] bg-wine text-white p-8">
+      <iconify-icon icon="ph:phone-call-light" class="text-3xl text-wood"></iconify-icon>
+      <h3 class="font-display text-[1.4rem] mt-4 mb-2">จองเซสชัน</h3><p class="text-[#EBD3CC] mb-6">โทรนัดเวลาและแจ้งเป้าหมายของคุณ</p>
+      <a href="tel:0863158211" class="inline-flex items-center gap-2 h-[50px] px-6 rounded-full bg-white text-wine font-display font-medium"><iconify-icon icon="lucide:phone" class="text-lg"></iconify-icon>086-315-8211</a>
+    </div>
+    <div class="reveal rounded-[28px] bg-white border border-sand p-8">
+      <iconify-icon icon="ph:chat-circle-light" class="text-3xl text-wine"></iconify-icon>
+      <h3 class="font-display text-[1.4rem] mt-4 mb-1">ช่องทางของสตูดิโอ</h3><p class="text-ink-soft text-[.9rem] mb-3">(ปกปิดไว้ในเว็บไซต์ตัวอย่าง)</p>
+      <p class="font-display tracking-wider" aria-disabled="true">โทร 09X-XXX-XXXX</p><p class="font-display tracking-wider" aria-disabled="true">LINE @XXXXXXX</p>
+    </div>
+    <div class="reveal rounded-[28px] bg-white border border-sand p-8">
+      <iconify-icon icon="ph:clock-light" class="text-3xl text-wine"></iconify-icon>
+      <h3 class="font-display text-[1.4rem] mt-4 mb-2">เวลาเปิด</h3>
+      <p>จันทร์–พฤหัส 07:30–19:30<br>ศุกร์ 07:30–18:30<br>เสาร์ 08:00–15:00<br>อาทิตย์ ปิด</p>
+      <p class="text-ink-soft text-[.88rem] mt-3">ข้อมูลจากไดเรกทอรีออนไลน์ โปรดโทรยืนยัน</p>
+    </div>
+  </div>
+  <div class="max-w-wrap mx-auto px-[22px] mt-5 grid md:grid-cols-[1fr_1.6fr] gap-5">
+    <div class="rounded-[28px] bg-sand/60 p-8">
+      <h3 class="font-display text-[1.4rem] mb-4">ที่อยู่</h3>
+      <p class="text-ink-soft">No. 47 Sukhumvit Soi 20, Khlong Toei, Bangkok 10110<br>(GM Service Apartment)</p>
+      <ul class="mt-6 space-y-2 text-ink-soft"><li>· BTS พร้อมพงษ์ / อโศก</li><li>· รองรับผู้ใช้วีลแชร์</li><li>· จองผ่าน ClassPass ได้</li></ul>
+    </div>
+    <div class="rounded-[28px] overflow-hidden border border-sand min-h-[340px] bg-sand">
+      <iframe title="แผนที่ Flex Your Abilities" loading="lazy" class="w-full h-full min-h-[340px] border-0" src="https://maps.google.com/maps?q=13.729165,100.564127&z=17&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="bg-wine-deep text-[#E9D6CF] pt-16 pb-10 text-[.95rem]">
+  <div class="max-w-wrap mx-auto px-[22px] grid gap-10 md:grid-cols-[1.5fr_1fr_1fr]">
+    <div><img src="assets/logo-white.png" alt="FLEX your abilities" class="h-[72px] w-auto mb-5"><p class="max-w-[36ch] text-[#D9BFB7]">สตูดิโอพิลาทิสแบบส่วนตัวในซอยสุขุมวิท 20 ดูแลแบบตัวต่อตัวและกลุ่มเล็ก 2–4 คน</p></div>
+    <div><h4 class="font-display text-white tracked text-[.8rem] uppercase mb-4">Studio</h4><p>47 สุขุมวิท 20 (GM Service Apartment)<br>คลองเตย กรุงเทพฯ 10110<br>BTS พร้อมพงษ์ / อโศก</p></div>
+    <div><h4 class="font-display text-white tracked text-[.8rem] uppercase mb-4">Contact</h4><p>จองเซสชัน <a href="tel:0863158211" class="text-white hover:underline">086-315-8211</a><br>สตูดิโอ <span aria-disabled="true">09X-XXX-XXXX</span><br>LINE <span aria-disabled="true">@XXXXXXX</span></p></div>
+  </div>
+  <div class="max-w-wrap mx-auto px-[22px] mt-12 pt-6 border-t border-white/10 flex flex-col md:flex-row justify-between gap-3 text-[.85rem] text-[#B99A92]">
+    <p>© Flex Your Abilities Studio</p>
+    <p>หน้านี้เป็นเว็บไซต์ตัวอย่าง จัดทำโดย uzismas · <a href="https://uzismas-portfolio.vercel.app/#contact" class="underline underline-offset-4 font-semibold hover:text-white">ติดต่อผู้ดูแล</a></p>
+  </div>
+</footer>
+<nav class="md:hidden fixed bottom-0 inset-x-0 z-[45] grid grid-cols-2 gap-2.5 p-[10px_14px_calc(10px+env(safe-area-inset-bottom))] bg-cream/95 backdrop-blur border-t border-sand" aria-label="ติดต่อด่วน">
+  <a href="tel:0863158211" class="inline-flex items-center justify-center gap-2 min-h-[50px] rounded-full bg-wine text-white font-display font-medium"><iconify-icon icon="lucide:phone" class="text-lg"></iconify-icon>โทรจอง</a>
+  <span aria-disabled="true" class="inline-flex items-center justify-center gap-2 min-h-[50px] rounded-full border border-wine/30 text-ink/70 font-medium"><span class="w-[9px] h-[9px] rounded-full bg-[#06C755]"></span>แอดไลน์</span>
+</nav>
+<script src="main.js"></script>
+</body>
+</html>

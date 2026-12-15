@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>คอร์สเรียนภาษาญี่ปุ่น | สถาบัน JACT คูคต</title>
+<meta name="description" content="สถาบัน JACT Japanese Active Learning Center สอนภาษาญี่ปุ่น คูคต ลำลูกกา หน้าปากทางเข้า ม.รังสิต กลุ่มเล็ก ตัวต่อตัว เรียนที่สถาบันหรือออนไลน์ ตั้งแต่เด็กถึงวัยทำงาน">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&family=Mitr:wght@400;500;600&family=Noto+Sans+Thai+Looped:wght@300;400;500&display=swap" rel="stylesheet">
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { paper:'#FFFDF5', sun:'#FFE45C', 'sun-deep':'#F5C800', leaf:'#2FA84F', 'leaf-deep':'#1F7A38', hanko:'#E8161B', ink:'#1E2A1F', 'ink-soft':'#5A6A5C', line:'#E6EFD9' },
+  fontFamily: { sans:['"Noto Sans Thai Looped"','system-ui','sans-serif'], display:['Mitr','"Noto Sans Thai Looped"','sans-serif'], jp:['"Klee One"','serif'] },
+  maxWidth: { wrap:'1200px' }
+} } }
+</script>
+<style>
+  .grid-paper{background-color:#FFFDF5;background-image:linear-gradient(#EEF3E4 1px,transparent 1px),linear-gradient(90deg,#EEF3E4 1px,transparent 1px);background-size:28px 28px}
+  .hl{background:linear-gradient(transparent 62%,#FFE45C 62%,#FFE45C 92%,transparent 92%)}
+  .flip{perspective:900px}
+  .flip-inner{position:relative;width:100%;height:100%;transition:transform .7s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
+  .flip:hover .flip-inner,.flip:focus-within .flip-inner{transform:rotateY(180deg)}
+  .flip-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:22px;display:grid;place-items:center;text-align:center}
+  .flip-back{transform:rotateY(180deg)}
+  .bob{animation:bob 6s ease-in-out infinite}
+  .bob2{animation:bob 7s ease-in-out -2s infinite}
+  @keyframes bob{50%{transform:translateY(-12px) rotate(var(--r,0deg))}}
+  .stamp{border:3px solid #E8161B;color:#E8161B;border-radius:12px;transform:rotate(-8deg)}
+  @media (prefers-reduced-motion:reduce){.bob,.bob2{animation:none}.flip-inner{transition:none}}
+</style>
+<link rel="stylesheet" href="demo.css">
+</head>
+<body class="bg-paper text-ink font-sans text-[1.05rem] leading-[1.8] overflow-x-hidden pb-[78px] md:pb-0">
+
+<div class="demo-bar bg-leaf-deep text-white text-[.82rem] font-medium py-1.5 px-5 leading-normal flex flex-wrap justify-center md:justify-between text-center md:text-left gap-x-6 md:px-[max(22px,calc((100vw-1200px)/2+22px))] relative z-50">
+  <span>เว็บไซต์ตัวอย่าง · ไม่ใช่เว็บไซต์ทางการของสถาบัน JACT</span>
+  <span data-expiry>เว็บไซต์นี้จะหมดอายุภายใน <b class="font-semibold" data-countdown>5 วัน 00 ชม. 00 น. 00 วิ</b> · <a class="demo-contact" href="https://uzismas-portfolio.vercel.app/#contact">โปรดติดต่อผู้ดูแล</a></span>
+</div>
+<header class="sticky top-0 z-[60] bg-paper/90 backdrop-blur border-b border-line">
+  <div class="max-w-wrap mx-auto px-[22px] h-[74px] md:h-[84px] flex items-center justify-between gap-6">
+    <a href="index.html" aria-label="สถาบัน JACT หน้าแรก" class="shrink-0"><img src="assets/logo.png" alt="JACT Japanese Active Learning Center" class="h-[48px] md:h-[56px] w-auto"></a>
+    <nav class="hidden md:flex gap-2 text-[.98rem]" aria-label="เมนูหลัก"><a href="index.html" class="font-display text-ink-soft hover:text-ink px-4 py-1.5 rounded-full hover:bg-sun/50 transition-colors">หน้าแรก</a><a href="services.html" aria-current="page" class="font-display text-ink px-4 py-1.5 rounded-full bg-sun">คอร์สเรียน</a><a href="contact.html" class="font-display text-ink-soft hover:text-ink px-4 py-1.5 rounded-full hover:bg-sun/50 transition-colors">ติดต่อ & การเดินทาง</a></nav>
+    <a href="tel:0863158211" class="hidden md:inline-flex items-center gap-2 h-[48px] px-6 rounded-full bg-leaf hover:bg-leaf-deep text-white font-display transition-colors shadow-[0_6px_0_#1F7A38] hover:shadow-[0_3px_0_#1F7A38] hover:translate-y-[3px]"><iconify-icon icon="lucide:phone" class="text-lg"></iconify-icon>สอบถามคอร์ส</a>
+    <button class="burger md:hidden w-[44px] h-[44px] grid place-items-center rounded-full bg-sun text-ink" aria-label="เปิดเมนู" aria-expanded="false"><iconify-icon icon="lucide:menu" class="text-xl"></iconify-icon></button>
+  </div>
+</header>
+<nav class="drawer" aria-label="เมนูมือถือ"><a href="index.html">หน้าแรก</a><a href="services.html" aria-current="page">คอร์สเรียน</a><a href="contact.html">ติดต่อ & การเดินทาง</a><a href="tel:0863158211">โทร 086-315-8211</a></nav>
+<main>
+<section class="grid-paper relative overflow-hidden border-b border-line">
+  <div class="absolute -right-20 -top-20 w-[340px] h-[340px] rounded-full bg-sun/80"></div>
+  <p class="absolute right-8 top-10 font-jp text-[7rem] md:text-[10rem] leading-none text-leaf/15 select-none" aria-hidden="true">学ぶ</p>
+  <div class="relative max-w-wrap mx-auto px-[22px] py-16 md:py-24">
+    <h1 class="font-display font-medium text-[clamp(2.4rem,5.4vw,4rem)] leading-[1.2] mb-4">คอร์สเรียน<span class="hl">ภาษาญี่ปุ่น</span></h1>
+    <p class="text-ink-soft text-[1.12rem] max-w-[56ch]">เลือกรูปแบบการเรียนที่เหมาะกับคุณ ตั้งแต่เด็กเล็กถึงวัยทำงาน ทั้งที่สถาบันและออนไลน์</p>
+  </div>
+</section>
+<section class="py-20 md:py-24"><div class="max-w-wrap mx-auto px-[22px] grid md:grid-cols-2 gap-5"><article class="reveal rounded-[28px] bg-sun p-8 md:p-10">
+        <div class="flex items-start justify-between gap-4"><div><p class="font-jp text-[1.5rem] text-ink">グループ</p><h2 class="font-display text-[1.7rem] mb-2">คลาสกลุ่มเล็ก</h2></div><iconify-icon icon="ph:users-three-duotone" class="text-4xl text-ink"></iconify-icon></div>
+        <p class="text-ink/75">เรียนเป็นกลุ่มเล็ก ที่สถาบันหรือออนไลน์ ได้ฝึกพูดกับเพื่อน</p></article><article class="reveal rounded-[28px] bg-white border border-line p-8 md:p-10">
+        <div class="flex items-start justify-between gap-4"><div><p class="font-jp text-[1.5rem] text-leaf">プライベート</p><h2 class="font-display text-[1.7rem] mb-2">เรียนตัวต่อตัว</h2></div><iconify-icon icon="ph:user-focus-duotone" class="text-4xl text-leaf"></iconify-icon></div>
+        <p class="text-ink-soft">เนื้อหาเฉพาะบุคคล ปรับตามเป้าหมาย เช่น สอบ ทำงาน หรือเดินทาง</p></article><article class="reveal rounded-[28px] bg-white border border-line p-8 md:p-10">
+        <div class="flex items-start justify-between gap-4"><div><p class="font-jp text-[1.5rem] text-hanko">オンライン</p><h2 class="font-display text-[1.7rem] mb-2">เรียนออนไลน์</h2></div><iconify-icon icon="ph:laptop-duotone" class="text-4xl text-hanko"></iconify-icon></div>
+        <p class="text-ink-soft">เรียนจากที่บ้านได้ ทั้งแบบกลุ่มเล็กและตัวต่อตัว</p></article><article class="reveal rounded-[28px] bg-leaf text-white p-8 md:p-10">
+        <div class="flex items-start justify-between gap-4"><div><p class="font-jp text-[1.5rem] text-sun">かつどう</p><h2 class="font-display text-[1.7rem] mb-2">กิจกรรมนอกสถานที่</h2></div><iconify-icon icon="ph:map-trifold-duotone" class="text-4xl text-sun"></iconify-icon></div>
+        <p class="text-white/85">กิจกรรมแบบบูรณาการที่พาไปเรียนรู้นอกห้องเรียน</p></article></div>
+  <div class="max-w-wrap mx-auto px-[22px] mt-5"><div class="reveal rounded-[28px] border-2 border-dashed border-leaf p-8 flex flex-col md:flex-row md:items-center justify-between gap-6"><div><h3 class="font-display text-[1.4rem]">ราคาและรอบเปิดคอร์ส</h3><p class="text-ink-soft">สถาบันประกาศเมื่อเปิดรับสมัครแต่ละรอบ เว็บไซต์ตัวอย่างนี้จึงยังไม่ระบุราคา</p></div><a href="tel:0863158211" class="shrink-0 inline-flex items-center gap-2 h-[52px] px-7 rounded-full bg-leaf hover:bg-leaf-deep text-white font-display transition-colors"><iconify-icon icon="lucide:phone" class="text-lg"></iconify-icon>สอบถามรอบถัดไป</a></div></div>
+</section>
+<section class="py-20 md:py-24 bg-white border-y border-line"><div class="max-w-[860px] mx-auto px-[22px]"><p class="font-display text-[.92rem] text-leaf-deep mb-3 inline-flex items-center gap-2"><span class="w-6 h-6 rounded-full bg-sun grid place-items-center text-[.7rem]">✦</span>คำถามที่พบบ่อย</p><h2 class="font-display font-medium text-[clamp(2rem,4.4vw,3.1rem)] leading-[1.25] ">ก่อนสมัครเรียน</h2><div class="mt-8 space-y-3"><details class="group rounded-2xl bg-white border border-line p-5"><summary class="flex justify-between items-center gap-4 cursor-pointer list-none font-display text-[1.12rem]">ไม่มีพื้นฐานเลย เรียนได้ไหม<span class="w-8 h-8 rounded-full bg-sun grid place-items-center transition-transform group-open:rotate-45"><iconify-icon icon="lucide:plus"></iconify-icon></span></summary><p class="text-ink-soft mt-3">ได้ สถาบันสอนตั้งแต่เด็กเล็กถึงวัยทำงาน โทรแจ้งพื้นฐานของคุณเพื่อเลือกรูปแบบที่เหมาะ</p></details><details class="group rounded-2xl bg-white border border-line p-5"><summary class="flex justify-between items-center gap-4 cursor-pointer list-none font-display text-[1.12rem]">ค่าเรียนเท่าไหร่<span class="w-8 h-8 rounded-full bg-sun grid place-items-center transition-transform group-open:rotate-45"><iconify-icon icon="lucide:plus"></iconify-icon></span></summary><p class="text-ink-soft mt-3">รายละเอียดคอร์สและราคาสถาบันประกาศเมื่อเปิดรับสมัครแต่ละรอบ โทรสอบถามได้โดยตรง</p></details><details class="group rounded-2xl bg-white border border-line p-5"><summary class="flex justify-between items-center gap-4 cursor-pointer list-none font-display text-[1.12rem]">เปิดคอร์สเมื่อไหร่<span class="w-8 h-8 rounded-full bg-sun grid place-items-center transition-transform group-open:rotate-45"><iconify-icon icon="lucide:plus"></iconify-icon></span></summary><p class="text-ink-soft mt-3">สถาบันประกาศกำหนดเปิดคอร์สผ่านช่องทางทางการ และเปิดเฉพาะวันที่มีการเรียนการสอน</p></details><details class="group rounded-2xl bg-white border border-line p-5"><summary class="flex justify-between items-center gap-4 cursor-pointer list-none font-display text-[1.12rem]">มีสิ่งอำนวยความสะดวกอะไรบ้าง<span class="w-8 h-8 rounded-full bg-sun grid place-items-center transition-transform group-open:rotate-45"><iconify-icon icon="lucide:plus"></iconify-icon></span></summary><p class="text-ink-soft mt-3">ห้องเรียนส่วนตัว Wi-Fi ฟรี และปลอดบุหรี่</p></details></div></div></section>
+</main>
+<footer class="bg-leaf-deep text-[#D8EBD9] pt-16 pb-10 text-[.95rem]">
+  <div class="max-w-wrap mx-auto px-[22px] grid gap-10 md:grid-cols-[1.5fr_1fr_1fr]">
+    <div><div class="inline-grid place-items-center w-[150px] h-[150px] rounded-full bg-sun mb-5"><img src="assets/logo.png" alt="JACT" class="w-[110px] h-auto"></div><p class="max-w-[36ch]">Japanese Active Learning Center สถาบันสอนภาษาญี่ปุ่น หน้าปากทางเข้า ม.รังสิต</p></div>
+    <div><h4 class="font-display text-white text-[1.1rem] mb-3">ที่ตั้ง</h4><p>300/41 ถ.พหลโยธิน 87 ต.คูคต<br>อ.ลำลูกกา จ.ปทุมธานี 12130<br>ชั้น 2 เหนือร้านกีต้าร์เมืองเอก</p></div>
+    <div><h4 class="font-display text-white text-[1.1rem] mb-3">ติดต่อ</h4><p>สอบถามคอร์ส <a href="tel:0863158211" class="text-sun hover:underline">086-315-8211</a><br>สถาบัน <span aria-disabled="true">09X-XXX-XXXX</span><br>LINE <span aria-disabled="true">@XXXXXXX</span></p></div>
+  </div>
+  <div class="max-w-wrap mx-auto px-[22px] mt-12 pt-6 border-t border-white/15 flex flex-col md:flex-row justify-between gap-3 text-[.85rem] text-[#A9CBAE]">
+    <p>© สถาบัน JACT</p>
+    <p>หน้านี้เป็นเว็บไซต์ตัวอย่าง จัดทำโดย uzismas · <a href="https://uzismas-portfolio.vercel.app/#contact" class="underline underline-offset-4 font-semibold hover:text-white">ติดต่อผู้ดูแล</a></p>
+  </div>
+</footer>
+<nav class="md:hidden fixed bottom-0 inset-x-0 z-[45] grid grid-cols-2 gap-2.5 p-[10px_14px_calc(10px+env(safe-area-inset-bottom))] bg-paper/95 backdrop-blur border-t border-line" aria-label="ติดต่อด่วน">
+  <a href="tel:0863158211" class="inline-flex items-center justify-center gap-2 min-h-[50px] rounded-full bg-leaf text-white font-display"><iconify-icon icon="lucide:phone" class="text-lg"></iconify-icon>โทรสอบถาม</a>
+  <span aria-disabled="true" class="inline-flex items-center justify-center gap-2 min-h-[50px] rounded-full border border-ink/25 text-ink/60 font-medium"><span class="w-[9px] h-[9px] rounded-full bg-[#06C755]"></span>แอดไลน์</span>
+</nav>
+<script src="main.js"></script>
+</body>
+</html>

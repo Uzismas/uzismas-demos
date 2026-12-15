@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PK Dance Studio | ห้องซ้อมเต้น & คอร์สเรียนเต้น ลาดพร้าว 1</title>
+<meta name="description" content="PK Dance Studio ลาดพร้าว 1 ห้องซ้อมเต้น 300 บาท/ชม. เปิด 24 ชม. และคอร์สเรียนเต้น PK CLASS StreetDance Cover Dance HipHop K-POP ใกล้ MRT พหลโยธิน">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;600;800&family=Noto+Sans+Thai:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { ink:'#0D0D0D', flame:'#FF4F0A', 'flame-deep':'#D93A00', volt:'#FFD60A', concrete:'#F2F2F0', smoke:'#5C5C5C' },
+  fontFamily: { sans:['"Noto Sans Thai"','system-ui','sans-serif'], display:['Kanit','"Noto Sans Thai"','sans-serif'] },
+  maxWidth: { wrap:'1240px' }
+} } }
+</script>
+<style>
+  .tape{display:flex;width:max-content;animation:tape 26s linear infinite}
+  .tape.rev{animation-direction:reverse}
+  @keyframes tape{to{transform:translateX(-50%)}}
+  .stroke{-webkit-text-stroke:1.5px currentColor;color:transparent}
+  .tilt{transform:rotate(-2.5deg)}
+  .hover-pop{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+  .hover-pop:hover{transform:translate(-4px,-4px);box-shadow:8px 8px 0 #0D0D0D}
+  .img-zoom img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+  .img-zoom:hover img{transform:scale(1.06)}
+  .noise{background-image:radial-gradient(rgba(255,255,255,.06) 1px,transparent 1px);background-size:14px 14px}
+  @media (prefers-reduced-motion:reduce){.tape{animation:none}}
+</style>
+<link rel="stylesheet" href="demo.css">
+</head>
+<body class="bg-white text-ink font-sans text-[1.05rem] leading-[1.75] overflow-x-hidden pb-[78px] md:pb-0">
+
+<div class="demo-bar bg-ink text-white text-[.82rem] font-medium py-1.5 px-5 leading-normal flex flex-wrap justify-center md:justify-between text-center md:text-left gap-x-6 md:px-[max(22px,calc((100vw-1240px)/2+22px))] relative z-50">
+  <span>เว็บไซต์ตัวอย่าง · ไม่ใช่เว็บไซต์ทางการของ PK Dance Studio</span>
+  <span data-expiry>เว็บไซต์นี้จะหมดอายุภายใน <b class="font-semibold text-volt" data-countdown>5 วัน 00 ชม. 00 น. 00 วิ</b> · <a class="demo-contact" href="https://uzismas-portfolio.vercel.app/#contact">โปรดติดต่อผู้ดูแล</a></span>
+</div>
+<header class="sticky top-0 z-[60] bg-white/95 backdrop-blur border-b-2 border-ink">
+  <div class="max-w-wrap mx-auto px-[22px] h-[70px] md:h-[80px] flex items-center justify-between gap-6">
+    <a href="index.html" aria-label="PK Dance Studio หน้าแรก" class="shrink-0"><img src="assets/logo.png" alt="PK Studio" class="h-[44px] md:h-[52px] w-auto"></a>
+    <nav class="hidden md:flex gap-9 font-display text-[1rem]" aria-label="เมนูหลัก"><a href="index.html" aria-current="page" class="relative text-ink font-semibold after:absolute after:left-0 after:right-0 after:-bottom-1.5 after:h-[3px] after:bg-flame">หน้าแรก</a><a href="services.html" class="text-smoke hover:text-ink transition-colors">คอร์ส & ห้องซ้อม</a><a href="contact.html" class="text-smoke hover:text-ink transition-colors">ติดต่อ & การเดินทาง</a></nav>
+    <a href="tel:0863158211" class="hidden md:inline-flex items-center gap-2 h-[48px] px-6 bg-flame hover:bg-flame-deep text-white font-display font-semibold border-2 border-ink shadow-[4px_4px_0_#0D0D0D] hover:shadow-[2px_2px_0_#0D0D0D] hover:translate-x-[2px] hover:translate-y-[2px] transition-all"><iconify-icon icon="lucide:phone" class="text-lg"></iconify-icon>จองห้อง / คอร์ส</a>
+    <button class="burger md:hidden w-[44px] h-[44px] grid place-items-center border-2 border-ink text-ink" aria-label="เปิดเมนู" aria-expanded="false"><iconify-icon icon="lucide:menu" class="text-xl"></iconify-icon></button>
+  </div>
+</header>
+<nav class="drawer" aria-label="เมนูมือถือ"><a href="index.html" aria-current="page">หน้าแรก</a><a href="services.html">คอร์ส & ห้องซ้อม</a><a href="contact.html">ติดต่อ & การเดินทาง</a><a href="tel:0863158211">โทร 086-315-8211</a></nav>
+
+<main>
+<section class="relative bg-ink text-white overflow-hidden">
+  <img src="assets/room-pk1.jpg" alt="ห้องซ้อม PK1 กระจกยาวเต็มผนัง" class="absolute inset-0 w-full h-full object-cover opacity-80">
+  <div class="absolute inset-0 bg-gradient-to-r from-ink via-ink/65 to-transparent"></div>
+  <div class="relative max-w-wrap mx-auto px-[22px] min-h-[80vh] md:min-h-[86vh] flex items-center py-20">
+    <div class="max-w-[720px]">
+      <span class="inline-block bg-volt text-ink font-display font-extrabold text-[1rem] px-4 py-1.5 border-2 border-ink tilt mb-7">OPEN 24 HRS · ลาดพร้าว 1</span>
+      <h1 class="font-display font-extrabold uppercase text-[clamp(3rem,8vw,6.4rem)] leading-[.95] mb-6">เต้นให้สุด<br><span class="text-flame">ซ้อมให้มันส์</span></h1>
+      <p class="text-[#D6D6D6] text-[1.15rem] max-w-[46ch] mb-9">ห้องซ้อมเต้นกระจกเต็มผนัง 2 ห้อง ชั่วโมงละ 300 บาท พร้อมคอร์สเรียนเต้น PK CLASS ตั้งแต่มือใหม่จนถึงสายโปร</p>
+      <div class="flex flex-wrap gap-4">
+        <a href="tel:0863158211" class="inline-flex items-center gap-2 h-[58px] px-8 bg-flame hover:bg-flame-deep text-white font-display font-semibold text-[1.1rem] border-2 border-white shadow-[5px_5px_0_#FFD60A] transition-colors"><iconify-icon icon="lucide:phone" class="text-lg"></iconify-icon>086-315-8211</a>
+        <a href="services.html" class="inline-flex items-center gap-2 h-[58px] px-8 border-2 border-white hover:bg-white hover:text-ink font-display font-semibold text-[1.1rem] transition-colors">ดูคอร์ส & ห้องซ้อม<iconify-icon icon="lucide:arrow-up-right"></iconify-icon></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-4 overflow-hidden bg-white"><div class="bg-volt text-ink border-y-2 border-ink overflow-hidden py-3 tilt -mx-4"><div class="tape"><span class="font-display font-extrabold text-[1.3rem] md:text-[1.7rem] px-6 whitespace-nowrap">STREET DANCE <span class="text-flame">✱</span></span><span class="font-display font-extrabold text-[1.3rem] md:text-[1.7rem] px-6 whitespace-nowrap">COVER DANCE <span class="text-flame">✱</span></span><span class="font-display font-extrabold text-[1.3rem] md:text-[1.7rem] px-6 whitespace-nowrap">HIP HOP <span class="text-flame">✱</span></span><span class="font-display font-extrabold text-[1.3rem] md:text-[1.7rem] px-6 whitespace-nowrap">STREET JAZZ <span class="text-flame">✱</span></span><span class="font-display font-extrabold text-[1.3rem] md:text-[1.7rem] px-6 whitespace-nowrap">K-POP <span class="text-flame">✱</span></span><span class="font-display font-extrabold text-[1.3rem] md:text-[1.7rem] px-6 whitespace-nowrap">ออกกำลังกาย <span class="text-flame">✱</span></span><span class="font-display font-extrabold text-[1.3rem] md:text-[1.7rem] px-6 whitespace-nowrap">ทีมเต้นโชว์ <span class="text-flame">✱</span></span><span class="font-display font-extrabold text-[1.3rem] md:text-[1.7rem] px-6 whitespace-nowrap">STREET DANCE <span class="text-flame">✱</span></span><span class="font-display font-extrabold text-[1.3rem] md:text-[1.7rem] px-6 whitespace-nowrap">COVER DANCE <span class="text-flame">✱</span></span><span class="font-display font-extrabold text-[1.3rem] md:text-[1.7rem] px-6 whitespace-nowrap">HIP HOP <span class="text-flame">✱</span></span><span class="font-display font-extrabold text-[1.3rem] md:text-[1.7rem] px-6 whitespace-nowrap">STREET JAZZ <span class="text-flame">✱</span></span><span class="font-display font-extrabold text-[1.3rem] md:text-[1.7rem] px-6 whitespace-nowrap">K-POP <span class="text-flame">✱</span></span><span class="font-display font-extrabold text-[1.3rem] md:text-[1.7rem] px-6 whitespace-nowrap">ออกกำลังกาย <span class="text-flame">✱</span></span><span class="font-display font-extrabold text-[1.3rem] md:text-[1.7rem] px-6 whitespace-nowrap">ทีมเต้นโชว์ <span class="text-flame">✱</span></span></div></div></section>
+
+<section class="py-24 md:py-28 bg-white">
+  <div class="max-w-wrap mx-auto px-[22px]">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+      <div><p class="font-display font-semibold text-[.9rem] tracking-[.18em] uppercase text-flame mb-3">// Rehearsal rooms</p><h2 class="font-display font-extrabold text-[clamp(2.2rem,5vw,3.8rem)] leading-[1.05] uppercase text-ink">ห้องซ้อม<br>2 ชั้น 2 ห้อง</h2></div>
+      <p class="text-smoke max-w-[40ch]">กระจกยาวเต็มผนัง พื้นไม้ ไฟสว่าง ขาตั้งกล้องพร้อมถ่ายคลิป เหมาะกับซ้อมเต้นคัฟเวอร์ ซ้อมทีม หรือถ่ายคอนเทนต์</p>
+    </div>
+    <div class="grid md:grid-cols-2 gap-7">
+      <article class="reveal hover-pop border-2 border-ink bg-white">
+        <div class="img-zoom overflow-hidden aspect-[16/9] border-b-2 border-ink"><img src="assets/room-pk1b.jpg" alt="ห้อง PK1 ชั้น 1" class="w-full h-full object-cover" loading="lazy"></div>
+        <div class="p-7 flex items-end justify-between gap-4"><div><p class="font-display font-extrabold text-[2rem] leading-none">PK1</p><p class="text-smoke">ชั้น 1</p></div><p class="font-display"><span class="text-[2.4rem] font-extrabold text-flame">300</span> บาท/ชม.</p></div>
+      </article>
+      <article class="reveal hover-pop border-2 border-ink bg-white">
+        <div class="img-zoom overflow-hidden aspect-[16/9] border-b-2 border-ink"><img src="assets/room-pk2.jpg" alt="ห้อง PK2 ชั้น 2" class="w-full h-full object-cover" loading="lazy"></div>
+        <div class="p-7 flex items-end justify-between gap-4"><div><p class="font-display font-extrabold text-[2rem] leading-none">PK2</p><p class="text-smoke">ชั้น 2</p></div><p class="font-display"><span class="text-[2.4rem] font-extrabold text-flame">300</span> บาท/ชม.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="relative bg-ink text-white py-24 md:py-28 noise overflow-hidden">
+  <div class="max-w-wrap mx-auto px-[22px] grid md:grid-cols-[1fr_1.1fr] gap-12 items-center">
+    <div class="reveal">
+      <p class="font-display font-semibold text-[.9rem] tracking-[.18em] uppercase text-volt mb-3">// PK CLASS</p>
+      <h2 class="font-display font-extrabold text-[clamp(2.2rem,5vw,3.8rem)] leading-[1.05] uppercase text-white">เรียนเต้น<br><span class="text-flame">2 หลักสูตร</span></h2>
+      <p class="text-[#CFCFCF] mt-5 mb-8 max-w-[46ch]">สอนโดยครูแพท ออกแบบท่าเต้นทีมเต้นโชว์ได้ เลือกเรียนตามเป้าหมายของคุณ</p>
+      <div class="space-y-4">
+        <div class="border-2 border-white/20 p-6 hover:border-volt transition-colors"><p class="font-display font-semibold text-volt">01 · สายสนุก</p><p class="font-display text-[1.3rem]">ออกกำลังกาย ปรับพื้นฐาน เต้นเพลงฮิต</p></div>
+        <div class="border-2 border-white/20 p-6 hover:border-volt transition-colors"><p class="font-display font-semibold text-volt">02 · สายโปร</p><p class="font-display text-[1.3rem]">Beginner ถึง Pro มีสอบวัดระดับและใบประกาศ</p></div>
+      </div>
+      <a href="services.html" class="inline-flex items-center gap-2 mt-8 font-display font-semibold text-volt hover:gap-3 transition-all">รายละเอียดคอร์ส<iconify-icon icon="lucide:arrow-right"></iconify-icon></a>
+    </div>
+    <div class="reveal">
+      <div class="border-2 border-white overflow-hidden img-zoom"><img src="assets/class.jpg" alt="บรรยากาศคลาส PK CLASS" class="w-full aspect-[16/7] object-cover" loading="lazy"></div>
+      <div class="grid grid-cols-2 gap-4 mt-4">
+        <div class="bg-flame border-2 border-white p-5"><p class="font-display font-extrabold text-[2rem] leading-none">FREE</p><p class="text-[.95rem] mt-1">Open Class เมื่อสมัครคอร์ส Private</p></div>
+        <div class="bg-volt text-ink border-2 border-white p-5"><p class="font-display font-extrabold text-[2rem] leading-none">5–10%</p><p class="text-[.95rem] mt-1">ส่วนลดสำหรับสมาชิก</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-4 overflow-hidden bg-white"><div class="bg-flame text-white border-y-2 border-ink overflow-hidden py-3 tilt -mx-4"><div class="tape rev"><span class="font-display font-extrabold text-[1.3rem] md:text-[1.7rem] px-6 whitespace-nowrap">STREET DANCE <span class="text-flame">✱</span></span><span class="font-display font-extrabold text-[1.3rem] md:text-[1.7rem] px-6 whitespace-nowrap">COVER DANCE <span class="text-flame">✱</span></span><span class="font-display font-extrabold text-[1.3rem] md:text-[1.7rem] px-6 whitespace-nowrap">HIP HOP <span class="text-flame">✱</span></span><span class="font-display font-extrabold text-[1.3rem] md:text-[1.7rem] px-6 whitespace-nowrap">STREET JAZZ <span class="text-flame">✱</span></span><span class="font-display font-extrabold text-[1.3rem] md:text-[1.7rem] px-6 whitespace-nowrap">K-POP <span class="text-flame">✱</span></span><span class="font-display font-extrabold text-[1.3rem] md:text-[1.7rem] px-6 whitespace-nowrap">ออกกำลังกาย <span class="text-flame">✱</span></span><span class="font-display font-extrabold text-[1.3rem] md:text-[1.7rem] px-6 whitespace-nowrap">ทีมเต้นโชว์ <span class="text-flame">✱</span></span><span class="font-display font-extrabold text-[1.3rem] md:text-[1.7rem] px-6 whitespace-nowrap">STREET DANCE <span class="text-flame">✱</span></span><span class="font-display font-extrabold text-[1.3rem] md:text-[1.7rem] px-6 whitespace-nowrap">COVER DANCE <span class="text-flame">✱</span></span><span class="font-display font-extrabold text-[1.3rem] md:text-[1.7rem] px-6 whitespace-nowrap">HIP HOP <span class="text-flame">✱</span></span><span class="font-display font-extrabold text-[1.3rem] md:text-[1.7rem] px-6 whitespace-nowrap">STREET JAZZ <span class="text-flame">✱</span></span><span class="font-display font-extrabold text-[1.3rem] md:text-[1.7rem] px-6 whitespace-nowrap">K-POP <span class="text-flame">✱</span></span><span class="font-display font-extrabold text-[1.3rem] md:text-[1.7rem] px-6 whitespace-nowrap">ออกกำลังกาย <span class="text-flame">✱</span></span><span class="font-display font-extrabold text-[1.3rem] md:text-[1.7rem] px-6 whitespace-nowrap">ทีมเต้นโชว์ <span class="text-flame">✱</span></span></div></div></section>
+
+<section class="py-24 md:py-28 bg-concrete">
+  <div class="max-w-wrap mx-auto px-[22px]">
+    <div class="text-center mb-12"><p class="font-display font-semibold text-[.9rem] tracking-[.18em] uppercase text-flame mb-3">// How to book</p><h2 class="font-display font-extrabold text-[clamp(2.2rem,5vw,3.8rem)] leading-[1.05] uppercase text-ink">จองง่าย 3 ขั้นตอน</h2></div>
+    <ol class="grid md:grid-cols-3 gap-6">
+      <li class="reveal hover-pop bg-white border-2 border-ink p-8"><p class="font-display font-extrabold text-[3.4rem] leading-none stroke text-ink">01</p><h3 class="font-display font-semibold text-[1.4rem] mt-3">โทรเช็กห้องว่าง</h3><p class="text-smoke">แจ้งวัน เวลา และจำนวนชั่วโมงที่ต้องการ</p></li>
+      <li class="reveal hover-pop bg-white border-2 border-ink p-8"><p class="font-display font-extrabold text-[3.4rem] leading-none stroke text-ink">02</p><h3 class="font-display font-semibold text-[1.4rem] mt-3">เลือกห้อง PK1 / PK2</h3><p class="text-smoke">หรือสอบถามคอร์สเรียนที่สนใจ</p></li>
+      <li class="reveal hover-pop bg-white border-2 border-ink p-8"><p class="font-display font-extrabold text-[3.4rem] leading-none stroke text-ink">03</p><h3 class="font-display font-semibold text-[1.4rem] mt-3">มาซ้อมได้เลย</h3><p class="text-smoke">จ่ายเงินสด บัตรเครดิต หรือ LINE Pay</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="py-20 bg-white">
+  <div class="max-w-wrap mx-auto px-[22px]">
+    <div class="relative bg-flame text-white border-2 border-ink shadow-[10px_10px_0_#0D0D0D] p-10 md:p-14 flex flex-col md:flex-row md:items-center justify-between gap-8">
+      <div><h2 class="font-display font-extrabold uppercase text-[clamp(2rem,4.6vw,3.4rem)] leading-[1.05]">พร้อมเต้นแล้วใช่ไหม?</h2><p class="text-white/90 mt-2">ใกล้ MRT พหลโยธิน ทางออก 5 · ยูเนี่ยนมอลล์ · เซ็นทรัลลาดพร้าว</p></div>
+      <a href="tel:0863158211" class="shrink-0 inline-flex items-center gap-2 h-[60px] px-9 bg-ink text-white font-display font-semibold text-[1.15rem] border-2 border-white"><iconify-icon icon="lucide:phone" class="text-lg"></iconify-icon>086-315-8211</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="bg-ink text-[#BDBDBD] pt-16 pb-10 text-[.95rem] noise">
+  <div class="max-w-wrap mx-auto px-[22px] grid gap-10 md:grid-cols-[1.5fr_1fr_1fr]">
+    <div><img src="assets/logo-white.png" alt="PK Studio" class="h-[64px] w-auto mb-5"><p class="max-w-[36ch]">ห้องซ้อมเต้นและคอร์สเรียนเต้นย่านลาดพร้าว 1 เปิด 24 ชั่วโมง</p></div>
+    <div><h4 class="font-display text-white text-[1.1rem] mb-3">สตูดิโอ</h4><p>243/25 ซ.ลาดพร้าว 1 ถ.ลาดพร้าว<br>แขวงจอมพล เขตจตุจักร กรุงเทพฯ 10900</p></div>
+    <div><h4 class="font-display text-white text-[1.1rem] mb-3">ติดต่อ</h4><p>จองห้อง/คอร์ส <a href="tel:0863158211" class="text-volt hover:underline">086-315-8211</a><br>สตูดิโอ <span aria-disabled="true">08X-XXX-XXXX</span><br>LINE <span aria-disabled="true">@XXXXXXX</span></p></div>
+  </div>
+  <div class="max-w-wrap mx-auto px-[22px] mt-12 pt-6 border-t border-white/10 flex flex-col md:flex-row justify-between gap-3 text-[.85rem] text-[#8A8A8A]">
+    <p>© PK Dance Studio</p>
+    <p>หน้านี้เป็นเว็บไซต์ตัวอย่าง จัดทำโดย uzismas · <a href="https://uzismas-portfolio.vercel.app/#contact" class="underline underline-offset-4 font-semibold hover:text-white">ติดต่อผู้ดูแล</a></p>
+  </div>
+</footer>
+<nav class="md:hidden fixed bottom-0 inset-x-0 z-[45] grid grid-cols-2 gap-2.5 p-[10px_14px_calc(10px+env(safe-area-inset-bottom))] bg-white border-t-2 border-ink" aria-label="ติดต่อด่วน">
+  <a href="tel:0863158211" class="inline-flex items-center justify-center gap-2 min-h-[50px] bg-flame text-white font-display font-semibold border-2 border-ink"><iconify-icon icon="lucide:phone" class="text-lg"></iconify-icon>โทรจอง</a>
+  <span aria-disabled="true" class="inline-flex items-center justify-center gap-2 min-h-[50px] border-2 border-ink/30 text-ink/60 font-medium"><span class="w-[9px] h-[9px] rounded-full bg-[#06C755]"></span>แอดไลน์</span>
+</nav>
+<script src="main.js"></script>
+</body>
+</html>

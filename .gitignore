@@ -1,0 +1,12 @@
+# Older demos keep their own GitHub repos and Vercel links
+mesuk-clinic/
+viera-clinic/
+so-clinic-demo/
+.vercel
+.env*
+.shots
+# Lead data with the shop's real phone/LINE stays local only
+SHOP-INFO.md
+NOTES.md
+_BRIEF.md
+.superdesign/

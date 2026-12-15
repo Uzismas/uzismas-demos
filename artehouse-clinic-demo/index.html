@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>อาเต้ เฮ้าส คลินิก สาขารังสิต | Face Designer by Dr.Bennie</title>
+<meta name="description" content="อาเต้ เฮ้าส คลินิก สาขารังสิต Face Designer by Dr.Bennie ปรับรูปหน้า ฟิลเลอร์ ร้อยไหม Skinboosters Sculptra ถ.รังสิต-ปทุมธานี">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600&family=Prompt:wght@400;500;600&display=swap" rel="stylesheet">
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { ice:'#F2FBFE', mist:'#DDF4FB', aqua:'#3CCDF0', 'aqua-deep':'#0FA3C8', ink:'#0E2A3A', 'ink-soft':'#557385', coral:'#F07A3A', 'coral-soft':'#FFE6D8' },
+  fontFamily: { sans:['"IBM Plex Sans Thai"','system-ui','sans-serif'], display:['Prompt','"IBM Plex Sans Thai"','sans-serif'] },
+  maxWidth: { wrap:'1200px' }
+} } }
+</script>
+<style>
+  .glass{background:rgba(255,255,255,.68);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.85)}
+  .glow{box-shadow:0 24px 60px -24px rgba(15,163,200,.45)}
+  .btn-aqua{background:linear-gradient(120deg,#3CCDF0,#0FA3C8);color:#fff;box-shadow:0 12px 28px -10px rgba(15,163,200,.7);position:relative;overflow:hidden}
+  .btn-aqua::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);transform:translateX(-120%);animation:shine 3.6s ease-in-out infinite}
+  @keyframes shine{60%,100%{transform:translateX(120%)}}
+  .blob{position:absolute;border-radius:9999px;filter:blur(60px);opacity:.55;animation:float 12s ease-in-out infinite;pointer-events:none}
+  @keyframes float{50%{transform:translate(20px,-18px) scale(1.06)}}
+  .sparkle::before{content:"✦";color:#3CCDF0;margin-right:.5rem}
+  .marquee{display:flex;width:max-content;animation:marq 36s linear infinite}
+  @keyframes marq{to{transform:translateX(-50%)}}
+  @media (prefers-reduced-motion:reduce){.btn-aqua::after,.blob,.marquee{animation:none}}
+</style>
+<link rel="stylesheet" href="demo.css">
+</head>
+<body class="bg-white text-ink font-sans text-[1.05rem] leading-[1.75] overflow-x-hidden pb-[78px] md:pb-0">
+
+<div class="demo-bar bg-aqua-deep text-white text-[.82rem] font-medium py-1.5 px-5 leading-normal flex flex-wrap justify-center md:justify-between text-center md:text-left gap-x-6 md:px-[max(22px,calc((100vw-1200px)/2+22px))] relative z-50">
+  <span>เว็บไซต์ตัวอย่าง · ไม่ใช่เว็บไซต์ทางการของอาเต้ เฮ้าส คลินิก</span>
+  <span data-expiry>เว็บไซต์นี้จะหมดอายุภายใน <b class="font-semibold" data-countdown>5 วัน 00 ชม. 00 น. 00 วิ</b> · <a class="demo-contact" href="https://uzismas-portfolio.vercel.app/#contact">โปรดติดต่อผู้ดูแล</a></span>
+</div>
+<header class="sticky top-0 z-[60] glass border-b border-mist/80">
+  <div class="max-w-wrap mx-auto px-[22px] h-[72px] md:h-[84px] flex items-center justify-between gap-6">
+    <a href="index.html" aria-label="อาเต้ เฮ้าส คลินิก หน้าแรก" class="shrink-0"><img src="assets/logo.jpg" alt="Arte House Clinic" class="h-[50px] md:h-[60px] w-auto mix-blend-multiply"></a>
+    <nav class="hidden md:flex gap-8 text-[.98rem]" aria-label="เมนูหลัก"><a href="index.html" aria-current="page" class="text-ink font-medium border-b-2 border-aqua py-1.5">หน้าแรก</a><a href="services.html" class="text-ink-soft hover:text-ink border-b-2 border-transparent hover:border-aqua py-1.5 transition-colors">บริการ</a><a href="contact.html" class="text-ink-soft hover:text-ink border-b-2 border-transparent hover:border-aqua py-1.5 transition-colors">ติดต่อ & การเดินทาง</a></nav>
+    <a href="tel:0863158211" class="hidden md:inline-flex btn-aqua items-center gap-2 h-[46px] px-6 rounded-full font-medium"><iconify-icon icon="lucide:phone" class="text-lg"></iconify-icon>ปรึกษาแพทย์</a>
+    <button class="burger md:hidden w-[44px] h-[44px] grid place-items-center rounded-full border border-mist bg-white/70 text-ink" aria-label="เปิดเมนู" aria-expanded="false"><iconify-icon icon="lucide:menu" class="text-xl"></iconify-icon></button>
+  </div>
+</header>
+<nav class="drawer" aria-label="เมนูมือถือ"><a href="index.html" aria-current="page">หน้าแรก</a><a href="services.html">บริการ</a><a href="contact.html">ติดต่อ & การเดินทาง</a><a href="tel:0863158211">โทร 086-315-8211</a></nav>
+
+<main>
+<section class="relative overflow-hidden bg-ice">
+  <div class="absolute inset-0">
+    <img src="assets/hero.jpg" alt="อาเต้ เฮ้าส คลินิก และ Dr.Bennie" class="w-full h-full object-cover object-[70%_30%] md:object-[100%_30%]">
+    <div class="absolute inset-0 bg-gradient-to-r from-white via-white/85 md:via-white/70 to-white/0"></div>
+    <div class="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-ice to-transparent"></div>
+  </div>
+  <div class="blob w-[380px] h-[380px] bg-aqua/70 -left-24 top-24"></div>
+  <div class="relative max-w-wrap mx-auto px-[22px] min-h-[78vh] md:min-h-[86vh] flex items-center py-20">
+    <div class="max-w-[620px]">
+      <span class="inline-flex items-center gap-2 glass rounded-full px-4 py-2 text-[.9rem] text-ink font-medium mb-6"><iconify-icon icon="ph:star-fill" class="text-[#F5B400]"></iconify-icon>Google 5.0 · 317 รีวิว</span>
+      <p class="font-display text-[.82rem] tracking-[.22em] uppercase text-aqua-deep font-medium mb-3 flex items-center gap-3"><span class="w-7 h-px bg-current"></span>Face Designer by Dr.Bennie · สาขารังสิต</p>
+      <h1 class="font-display text-[clamp(2.6rem,6.2vw,4.8rem)] font-semibold leading-[1.12] tracking-tight mb-6">ออกแบบใบหน้า<br><span class="bg-gradient-to-r from-aqua to-aqua-deep bg-clip-text text-transparent">ให้สวยในแบบคุณ</span></h1>
+      <p class="text-ink-soft text-[1.15rem] max-w-[48ch] mb-8">ปรับรูปหน้า ฟิลเลอร์ และร้อยไหม โดยแพทย์ วางแผนจากโครงหน้าจริงของคุณ ที่อาเต้ เฮ้าส คลินิก ถ.รังสิต-ปทุมธานี</p>
+      <div class="flex flex-wrap gap-3">
+        <a href="tel:0863158211" class="btn-aqua inline-flex items-center gap-2 h-[56px] px-8 rounded-full font-medium text-[1.08rem]"><iconify-icon icon="lucide:phone" class="text-lg"></iconify-icon>086-315-8211</a>
+        <a href="services.html" class="glass inline-flex items-center gap-2 h-[56px] px-8 rounded-full font-medium text-[1.08rem] hover:bg-white transition-colors">ดูบริการทั้งหมด<iconify-icon icon="lucide:arrow-right"></iconify-icon></a>
+      </div>
+      <ul class="flex flex-wrap gap-x-6 gap-y-2 mt-8 text-[.95rem] text-ink-soft">
+        <li class="sparkle">เปิด 10:00–20:00 น.</li><li class="sparkle">หยุดวันอาทิตย์</li><li class="sparkle">มีที่จอดรถ</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="bg-white border-y border-mist overflow-hidden py-6"><div class="marquee"><span class="font-display text-[1.25rem] md:text-[1.6rem] text-ink/70 px-7">✦ ปรับรูปหน้า</span><span class="font-display text-[1.25rem] md:text-[1.6rem] text-ink/70 px-7">✦ ฟิลเลอร์หน้าผาก</span><span class="font-display text-[1.25rem] md:text-[1.6rem] text-ink/70 px-7">✦ ฟิลเลอร์คาง</span><span class="font-display text-[1.25rem] md:text-[1.6rem] text-ink/70 px-7">✦ ร้อยไหม</span><span class="font-display text-[1.25rem] md:text-[1.6rem] text-ink/70 px-7">✦ Skinboosters</span><span class="font-display text-[1.25rem] md:text-[1.6rem] text-ink/70 px-7">✦ Sculptra</span><span class="font-display text-[1.25rem] md:text-[1.6rem] text-ink/70 px-7">✦ Face Designer by Dr.Bennie</span><span class="font-display text-[1.25rem] md:text-[1.6rem] text-ink/70 px-7">✦ ปรับรูปหน้า</span><span class="font-display text-[1.25rem] md:text-[1.6rem] text-ink/70 px-7">✦ ฟิลเลอร์หน้าผาก</span><span class="font-display text-[1.25rem] md:text-[1.6rem] text-ink/70 px-7">✦ ฟิลเลอร์คาง</span><span class="font-display text-[1.25rem] md:text-[1.6rem] text-ink/70 px-7">✦ ร้อยไหม</span><span class="font-display text-[1.25rem] md:text-[1.6rem] text-ink/70 px-7">✦ Skinboosters</span><span class="font-display text-[1.25rem] md:text-[1.6rem] text-ink/70 px-7">✦ Sculptra</span><span class="font-display text-[1.25rem] md:text-[1.6rem] text-ink/70 px-7">✦ Face Designer by Dr.Bennie</span></div></section>
+
+<section class="relative py-24 md:py-28 bg-white overflow-hidden">
+  <div class="blob w-[460px] h-[460px] bg-mist -right-40 top-10"></div>
+  <div class="relative max-w-wrap mx-auto px-[22px]">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+      <div><p class="font-display text-[.82rem] tracking-[.22em] uppercase text-aqua-deep font-medium mb-3 flex items-center gap-3"><span class="w-7 h-px bg-current"></span>Treatments</p><h2 class="font-display text-[clamp(2rem,4.4vw,3.2rem)] font-semibold leading-tight">บริการเด่นของคลินิก</h2></div>
+      <p class="text-ink-soft max-w-[42ch]">ทุกบริการเริ่มจากการปรึกษาแพทย์ ราคาขึ้นอยู่กับแผนการรักษาของแต่ละคน</p>
+    </div>
+    <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      <article class="reveal group glass glow rounded-[26px] p-7 hover:-translate-y-1.5 transition-transform duration-500">
+        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-aqua to-aqua-deep text-white grid place-items-center text-2xl mb-6 shadow-lg shadow-aqua/30"><iconify-icon icon="lucide:scan-face"></iconify-icon></div>
+        <p class="font-display text-[.78rem] tracking-[.18em] uppercase text-aqua-deep mb-1">Face Contouring</p>
+        <h3 class="font-display text-[1.45rem] font-semibold mb-2">ปรับรูปหน้า</h3>
+        <p class="text-ink-soft text-[.98rem]">ออกแบบสัดส่วนใบหน้าให้สมดุลกับโครงหน้าเดิม วางแผนร่วมกับแพทย์ก่อนทำทุกครั้ง</p>
+        <a href="services.html" class="inline-flex items-center gap-1.5 mt-5 text-aqua-deep font-medium group-hover:gap-3 transition-all">ดูรายละเอียด<iconify-icon icon="lucide:arrow-right"></iconify-icon></a>
+      </article>
+      <article class="reveal group glass glow rounded-[26px] p-7 hover:-translate-y-1.5 transition-transform duration-500">
+        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-aqua to-aqua-deep text-white grid place-items-center text-2xl mb-6 shadow-lg shadow-aqua/30"><iconify-icon icon="lucide:syringe"></iconify-icon></div>
+        <p class="font-display text-[.78rem] tracking-[.18em] uppercase text-aqua-deep mb-1">Dermal Filler</p>
+        <h3 class="font-display text-[1.45rem] font-semibold mb-2">ฟิลเลอร์</h3>
+        <p class="text-ink-soft text-[.98rem]">เติมเต็มหน้าผาก คาง ขมับ และร่องลึก คลินิกอยู่ในรายชื่อคลินิกที่ใช้ Restylane</p>
+        <a href="services.html" class="inline-flex items-center gap-1.5 mt-5 text-aqua-deep font-medium group-hover:gap-3 transition-all">ดูรายละเอียด<iconify-icon icon="lucide:arrow-right"></iconify-icon></a>
+      </article>
+      <article class="reveal group glass glow rounded-[26px] p-7 hover:-translate-y-1.5 transition-transform duration-500">
+        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-aqua to-aqua-deep text-white grid place-items-center text-2xl mb-6 shadow-lg shadow-aqua/30"><iconify-icon icon="lucide:sparkles"></iconify-icon></div>
+        <p class="font-display text-[.78rem] tracking-[.18em] uppercase text-aqua-deep mb-1">Thread Lift</p>
+        <h3 class="font-display text-[1.45rem] font-semibold mb-2">ร้อยไหม</h3>
+        <p class="text-ink-soft text-[.98rem]">ยกกระชับกรอบหน้าและแก้มที่หย่อนคล้อย ช่วยให้ใบหน้ากระชับขึ้น</p>
+        <a href="services.html" class="inline-flex items-center gap-1.5 mt-5 text-aqua-deep font-medium group-hover:gap-3 transition-all">ดูรายละเอียด<iconify-icon icon="lucide:arrow-right"></iconify-icon></a>
+      </article>
+      <article class="reveal group glass glow rounded-[26px] p-7 hover:-translate-y-1.5 transition-transform duration-500">
+        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-aqua to-aqua-deep text-white grid place-items-center text-2xl mb-6 shadow-lg shadow-aqua/30"><iconify-icon icon="lucide:droplets"></iconify-icon></div>
+        <p class="font-display text-[.78rem] tracking-[.18em] uppercase text-aqua-deep mb-1">Skin Quality</p>
+        <h3 class="font-display text-[1.45rem] font-semibold mb-2">Skinboosters & Sculptra</h3>
+        <p class="text-ink-soft text-[.98rem]">ฟื้นฟูผิวให้ชุ่มชื้น อิ่มฟู และกระตุ้นคอลลาเจน ด้วย Restylane SKINBOOSTERS และ Sculptra</p>
+        <a href="services.html" class="inline-flex items-center gap-1.5 mt-5 text-aqua-deep font-medium group-hover:gap-3 transition-all">ดูรายละเอียด<iconify-icon icon="lucide:arrow-right"></iconify-icon></a>
+      </article></div>
+  </div>
+</section>
+
+<section class="py-24 md:py-28 bg-ice">
+  <div class="max-w-wrap mx-auto px-[22px] grid md:grid-cols-[1fr_1.1fr] gap-12 md:gap-16 items-center">
+    <div class="reveal relative">
+      <div class="rounded-[32px] overflow-hidden glow aspect-[4/5] bg-mist"><img src="assets/doctor.jpg" alt="Dr.Bennie แพทย์ประจำอาเต้ เฮ้าส คลินิก" class="w-full h-full object-cover object-top" loading="lazy"></div>
+      <div class="glass glow rounded-[22px] px-5 py-4 absolute -bottom-6 right-4 md:-right-8">
+        <p class="font-display font-semibold text-[1.1rem]">Dr.Bennie</p><p class="text-ink-soft text-[.9rem]">Face Designer</p>
+      </div>
+    </div>
+    <div class="reveal">
+      <p class="font-display text-[.82rem] tracking-[.22em] uppercase text-aqua-deep font-medium mb-3 flex items-center gap-3"><span class="w-7 h-px bg-current"></span>House of ART</p>
+      <h2 class="font-display text-[clamp(2rem,4.4vw,3.2rem)] font-semibold leading-tight mb-5">ความสวยที่ออกแบบ<br>เฉพาะใบหน้าคุณ</h2>
+      <p class="text-ink-soft mb-8">อาเต้ เฮ้าส คลินิก ก่อตั้งเมื่อปี 2566 มีสาขาที่รังสิตและสระบุรี แนวคิดของคลินิกคือ Face Designer ออกแบบใบหน้าให้สมดุล ดูเป็นธรรมชาติ และเข้ากับตัวตนของคุณ</p>
+      <ul class="grid sm:grid-cols-2 gap-4">
+        <li class="glass rounded-2xl p-5"><iconify-icon icon="lucide:stethoscope" class="text-aqua-deep text-2xl"></iconify-icon><p class="font-medium mt-2">แพทย์ประเมินและทำเอง</p></li>
+        <li class="glass rounded-2xl p-5"><iconify-icon icon="lucide:badge-check" class="text-aqua-deep text-2xl"></iconify-icon><p class="font-medium mt-2">Restylane · Skinboosters · Sculptra</p></li>
+        <li class="glass rounded-2xl p-5"><iconify-icon icon="lucide:door-closed" class="text-aqua-deep text-2xl"></iconify-icon><p class="font-medium mt-2">ห้องทำหัตถการส่วนตัว</p></li>
+        <li class="glass rounded-2xl p-5"><iconify-icon icon="lucide:car" class="text-aqua-deep text-2xl"></iconify-icon><p class="font-medium mt-2">มีที่จอดรถ · Wi-Fi</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="py-24 md:py-28 bg-white">
+  <div class="max-w-wrap mx-auto px-[22px]">
+    <div class="text-center max-w-[640px] mx-auto mb-14"><p class="font-display text-[.82rem] tracking-[.22em] uppercase text-aqua-deep font-medium mb-3 inline-flex items-center gap-3"><span class="w-7 h-px bg-current"></span>How it works</p><h2 class="font-display text-[clamp(2rem,4.4vw,3.2rem)] font-semibold leading-tight">เริ่มต้นง่ายใน 3 ขั้นตอน</h2></div>
+    <ol class="grid md:grid-cols-3 gap-5">
+      <li class="reveal rounded-[26px] border border-mist p-8 bg-gradient-to-b from-ice to-white"><span class="font-display text-[3rem] leading-none bg-gradient-to-br from-aqua to-aqua-deep bg-clip-text text-transparent font-semibold">01</span><h3 class="font-display text-[1.35rem] font-semibold mt-4 mb-2">โทรนัดปรึกษา</h3><p class="text-ink-soft">แจ้งเรื่องที่อยากปรับ และนัดวันเวลาที่สะดวก</p></li>
+      <li class="reveal rounded-[26px] border border-mist p-8 bg-gradient-to-b from-ice to-white"><span class="font-display text-[3rem] leading-none bg-gradient-to-br from-aqua to-aqua-deep bg-clip-text text-transparent font-semibold">02</span><h3 class="font-display text-[1.35rem] font-semibold mt-4 mb-2">แพทย์ประเมินใบหน้า</h3><p class="text-ink-soft">วิเคราะห์โครงหน้า วางแผน และแจ้งค่าใช้จ่ายก่อนทำ</p></li>
+      <li class="reveal rounded-[26px] border border-mist p-8 bg-gradient-to-b from-ice to-white"><span class="font-display text-[3rem] leading-none bg-gradient-to-br from-aqua to-aqua-deep bg-clip-text text-transparent font-semibold">03</span><h3 class="font-display text-[1.35rem] font-semibold mt-4 mb-2">ทำหัตถการและติดตามผล</h3><p class="text-ink-soft">ทำในห้องส่วนตัว พร้อมคำแนะนำการดูแลหลังทำ</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="py-24 md:py-28 bg-ice">
+  <div class="max-w-wrap mx-auto px-[22px] grid md:grid-cols-[1.2fr_1fr] gap-10 items-center">
+    <div class="reveal rounded-[32px] overflow-hidden glow aspect-[16/11] bg-mist"><img src="assets/clinic-front.jpg" alt="หน้าคลินิกอาเต้ เฮ้าส" class="w-full h-full object-cover" loading="lazy"></div>
+    <div class="reveal">
+      <p class="font-display text-[.82rem] tracking-[.22em] uppercase text-aqua-deep font-medium mb-3 flex items-center gap-3"><span class="w-7 h-px bg-current"></span>Visit us</p>
+      <h2 class="font-display text-[clamp(2rem,4.4vw,3rem)] font-semibold leading-tight mb-6">สาขารังสิต</h2>
+      <ul class="space-y-4 text-ink-soft">
+        <li class="flex gap-3"><iconify-icon icon="lucide:map-pin" class="text-aqua-deep text-xl mt-1"></iconify-icon><span>308 ถ.รังสิต-ปทุมธานี ต.ประชาธิปัตย์ อ.ธัญบุรี จ.ปทุมธานี</span></li>
+        <li class="flex gap-3"><iconify-icon icon="lucide:clock" class="text-aqua-deep text-xl mt-1"></iconify-icon><span>10:00–20:00 น. หยุดวันอาทิตย์ (โปรดโทรยืนยันก่อนเข้ารับบริการ)</span></li>
+        <li class="flex gap-3"><iconify-icon icon="lucide:credit-card" class="text-aqua-deep text-xl mt-1"></iconify-icon><span>รับเงินสด และบัตร Visa / Mastercard</span></li>
+      </ul>
+      <a href="contact.html" class="glass inline-flex items-center gap-2 h-[52px] px-7 rounded-full font-medium mt-8 hover:bg-white">ดูแผนที่ & การเดินทาง<iconify-icon icon="lucide:arrow-right"></iconify-icon></a>
+    </div>
+  </div>
+</section>
+
+<section class="py-20">
+  <div class="max-w-wrap mx-auto px-[22px]">
+    <div class="relative overflow-hidden rounded-[32px] bg-gradient-to-br from-aqua to-aqua-deep text-white p-10 md:p-16 text-center">
+      <div class="blob w-[300px] h-[300px] bg-white/40 -top-24 -left-16"></div>
+      <h2 class="relative font-display text-[clamp(1.9rem,4.2vw,3rem)] font-semibold leading-tight mb-3">พร้อมออกแบบใบหน้าใหม่แล้วหรือยัง</h2>
+      <p class="relative text-white/85 mb-8">ปรึกษาแพทย์ก่อนตัดสินใจ ไม่มีค่าใช้จ่ายในการโทรสอบถาม</p>
+      <a href="tel:0863158211" class="relative inline-flex items-center gap-2 h-[58px] px-9 rounded-full bg-white text-aqua-deep font-semibold text-[1.1rem] hover:-translate-y-1 transition-transform shadow-xl"><iconify-icon icon="lucide:phone" class="text-lg"></iconify-icon>086-315-8211</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="bg-ink text-[#B9D3DE] pt-16 pb-10 text-[.95rem]">
+  <div class="max-w-wrap mx-auto px-[22px] grid gap-10 md:grid-cols-[1.6fr_1fr_1fr]">
+    <div>
+      <img src="assets/logo.jpg" alt="Arte House Clinic" class="h-[64px] w-auto rounded-2xl bg-white p-2 mb-5">
+      <p class="max-w-[34ch]">อาเต้ เฮ้าส คลินิก สาขารังสิต · Face Designer by Dr.Bennie ปรับรูปหน้า ฟิลเลอร์ ร้อยไหม ดูแลโดยแพทย์</p>
+    </div>
+    <div>
+      <h4 class="font-display text-white text-[1.1rem] mb-3">ที่อยู่</h4>
+      <p>308 ถ.รังสิต-ปทุมธานี ต.ประชาธิปัตย์<br>อ.ธัญบุรี จ.ปทุมธานี 12130</p>
+    </div>
+    <div>
+      <h4 class="font-display text-white text-[1.1rem] mb-3">ติดต่อ</h4>
+      <p>จองคิว <a href="tel:0863158211" class="text-white hover:text-aqua">086-315-8211</a><br>เบอร์คลินิก <span aria-disabled="true">09X-XXX-XXXX</span><br>LINE <span aria-disabled="true">@XXXXXXX</span></p>
+    </div>
+  </div>
+  <div class="max-w-wrap mx-auto px-[22px] mt-12 pt-6 border-t border-white/10 flex flex-col md:flex-row justify-between gap-3 text-[.85rem] text-[#7FA2B2]">
+    <p>© อาเต้ เฮ้าส คลินิก (Arte House Clinic)</p>
+    <p>หน้านี้เป็นเว็บไซต์ตัวอย่าง จัดทำโดย uzismas · <a href="https://uzismas-portfolio.vercel.app/#contact" class="underline underline-offset-4 font-semibold hover:text-white">ติดต่อผู้ดูแล</a></p>
+  </div>
+</footer>
+<nav class="md:hidden fixed bottom-0 inset-x-0 z-[45] grid grid-cols-2 gap-2.5 p-[10px_14px_calc(10px+env(safe-area-inset-bottom))] bg-white/95 backdrop-blur border-t border-mist" aria-label="ติดต่อด่วน">
+  <a href="tel:0863158211" class="btn-aqua inline-flex items-center justify-center gap-2 min-h-[50px] rounded-full font-medium"><iconify-icon icon="lucide:phone" class="text-lg"></iconify-icon>โทรปรึกษา</a>
+  <span aria-disabled="true" class="inline-flex items-center justify-center gap-2 min-h-[50px] rounded-full border border-ink/30 text-ink/70 font-medium"><span class="w-[9px] h-[9px] rounded-full bg-[#06C755]"></span>แอดไลน์</span>
+</nav>
+<script src="main.js"></script>
+</body>
+</html>

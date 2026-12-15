@@ -1,0 +1,349 @@
+<!DOCTYPE html><html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>K.Brow by The Beauty Art | สักคิ้ว สักขอบตา สักปาก ซีคอนบางแค</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          paper: '#ffffff',
+          cream: '#F7F2EF',
+          stone: '#E8DFDA',
+          ink: '#1A1A1A',
+          'ink-soft': '#6B6360',
+          acc: '#B5786A',
+          'acc-ink': '#8F5446',
+          'on-dark': '#ffffff',
+          'on-dark-soft': '#D9D0CB',
+        },
+        fontFamily: {
+          sans: ['Anuphan', 'Noto Sans Thai', 'system-ui', 'sans-serif'],
+        },
+        maxWidth: {
+          wrap: '1160px',
+        },
+        animation: {
+          marquee: 'marquee 30s linear infinite',
+          'marquee-fast': 'marquee 20s linear infinite',
+        },
+        keyframes: {
+          marquee: {
+            '0%': { transform: 'translateX(0%)' },
+            '100%': { transform: 'translateX(-100%)' },
+          }
+        }
+      }
+    }
+  }
+</script>
+<style>
+  body { font-family: 'Anuphan', sans-serif; }
+  .eyebrow::before { content: ""; width: 28px; height: 1px; background: #B5786A; display: inline-block; }
+  .reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1); }
+  .reveal.in { opacity: 1; transform: none; }
+  /* Utility for hiding scrollbar in marquee */
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+</style>
+<link rel="stylesheet" href="demo.css">
+</head>
+<body class="bg-paper text-ink text-[1.0625rem] leading-[1.75] overflow-x-hidden md:pb-0 pb-[78px]">
+
+  <!-- Demo Bar -->
+  <div class="demo-bar bg-acc-ink text-white text-[.82rem] font-medium py-1.5 px-5 leading-normal flex flex-wrap justify-center md:justify-between text-center md:text-left gap-x-6 md:px-[max(22px,calc((100vw-1160px)/2+22px))] relative z-50">
+    <span>เว็บไซต์ตัวอย่าง · ไม่ใช่เว็บไซต์ทางการของ K.Brow by The Beauty Art</span>
+    <span data-expiry>เว็บไซต์นี้จะหมดอายุภายใน <b class="font-semibold" data-countdown>5 วัน 00 ชม. 00 น. 00 วิ</b> · <a class="demo-contact" href="https://uzismas-portfolio.vercel.app/#contact">โปรดติดต่อผู้ดูแล</a></span>
+  </div>
+
+  <!-- Header -->
+  <header style="top:var(--bar-h,34px)" class="absolute left-0 right-0 z-[60] bg-white/70 backdrop-blur-md border-b border-white/20">
+    <div class="max-w-wrap mx-auto px-[22px] flex items-center justify-between h-[68px] md:h-[80px]">
+      <a href="index.html" class="flex items-center gap-2.5 no-underline" id="brand-logo" aria-label="K.Brow หน้าแรก">
+        <img src="assets/logo.jpg" alt="K.Brow by The Beauty Art" class="h-[58px] w-[190px] object-cover object-center mix-blend-multiply opacity-90">
+      </a>
+      <nav class="hidden md:flex gap-[30px]">
+        <a href="index.html" class="text-[.98rem] text-ink border-b-2 border-acc py-1.5 px-0.5" aria-current="page" id="nav-home">หน้าแรก</a>
+        <a href="services.html" class="text-[.98rem] text-ink-soft hover:text-ink hover:border-acc border-b-2 border-transparent py-1.5 px-0.5 transition-colors" id="nav-services">เมนูบริการ & ราคา</a>
+        <a href="contact.html" class="text-[.98rem] text-ink-soft hover:text-ink hover:border-acc border-b-2 border-transparent py-1.5 px-0.5 transition-colors" id="nav-contact">ติดต่อ & การเดินทาง</a>
+      </nav>
+      <a href="tel:0863158211" class="hidden md:inline-flex items-center justify-center gap-2 min-h-[44px] px-[22px] bg-ink hover:bg-acc-ink text-white rounded-full font-medium text-base transition-colors duration-300" id="header-cta">
+        จองคิวปรึกษา
+      </a>
+      <button class="burger md:hidden w-[44px] h-[44px] grid place-items-center bg-transparent border border-stone rounded-full text-ink" aria-label="เปิดเมนู" aria-expanded="false">
+        <span class="block w-[18px] h-[1.5px] bg-current relative before:content-[''] before:absolute before:-top-[6px] before:block before:w-[18px] before:h-[1.5px] before:bg-current"></span>
+      </button>
+    </div>
+  </header>
+  <nav class="drawer" aria-label="เมนูมือถือ"><a href="index.html" aria-current="page">หน้าแรก</a><a href="services.html" >เมนูบริการ &amp; ราคา</a><a href="contact.html" >ติดต่อ &amp; การเดินทาง</a><a href="tel:0863158211">โทร 086-315-8211</a></nav>
+
+  <main>
+    <!-- Cinematic Hero Section -->
+    <section class="relative w-full min-h-[78vh] md:min-h-[88vh] flex items-end pb-[80px] md:pb-[120px] pt-[140px]">
+      <!-- Background Image -->
+      <div class="absolute inset-0 z-0">
+        <img src="https://images.unsplash.com/photo-1589525231707-f2de2428f59c?auto=format&fit=crop&w=2000&q=80" alt="Beauty Studio Permanent Makeup" class="w-full h-full object-cover object-center">
+      </div>
+      
+      <!-- Gradient Overlay (Dark to Transparent) -->
+      <div class="absolute inset-0 z-10 bg-gradient-to-tr from-ink/90 via-ink/50 to-transparent"></div>
+
+      <div class="relative z-20 w-full max-w-wrap mx-auto px-[22px] flex flex-col md:flex-row items-end justify-between gap-8 md:gap-12">
+        <!-- Hero Content (Left) -->
+        <div class="max-w-[700px]">
+          <p class="eyebrow flex items-center gap-3 text-[.86rem] tracking-[.2em] text-[#E3B9AD] font-medium mb-[14px] uppercase">Permanent Makeup · ซีคอนบางแค</p>
+          <h1 class="text-[clamp(2.5rem,7vw,5rem)] font-semibold leading-[1.1] text-white tracking-tight mb-6">
+            คิ้ว ปาก ขอบตา<br>สวยลงตัว ตื่นมาก็พร้อม
+          </h1>
+          <p class="text-on-dark-soft text-[1.15rem] md:text-[1.25rem] max-w-[54ch] mb-8 leading-relaxed">
+            K.Brow by The Beauty Art ร้านสักคิ้ว สักขอบตา และสักปาก ชั้น 2 ซีคอนบางแค ใกล้ MRT สถานีภาษีเจริญ มีให้เลือกหลายสไตล์ ตั้งแต่ Fluffy Brows ถึง Velvet Tint Lips
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <a href="tel:0863158211" class="inline-flex items-center justify-center gap-2 min-h-[56px] px-8 bg-white hover:bg-cream text-ink rounded-full font-medium text-[1.1rem] transition-transform duration-300 hover:-translate-y-1 shadow-[0_8px_20px_rgba(0,0,0,0.2)]" id="hero-cta-call">
+              <iconify-icon icon="lucide:phone" class="text-lg"></iconify-icon>
+              086-315-8211
+            </a>
+            <a href="services.html" class="inline-flex items-center justify-center gap-2 min-h-[56px] px-8 border border-white/40 hover:bg-white/10 text-white rounded-full font-medium text-[1.1rem] backdrop-blur-sm transition-all duration-300 hover:-translate-y-1" id="hero-cta-services">
+              ดูเมนูบริการ & ราคา
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Info Card (Right) -->
+        <div class="w-full md:w-[360px] bg-white/70 backdrop-blur-[20px] rounded-[24px] p-8 border border-white/50 shadow-[0_20px_40px_rgba(0,0,0,0.1)] mb-[-120px] md:mb-[-160px]">
+          <div class="flex flex-col gap-5">
+             <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-full bg-cream flex items-center justify-center shrink-0">
+                   <iconify-icon icon="lucide:map-pin" class="text-acc-ink text-xl"></iconify-icon>
+                </div>
+                <div>
+                   <h4 class="font-medium text-ink mb-1">ที่ตั้งร้าน</h4>
+                   <p class="text-[.95rem] text-ink-soft leading-snug">ซีคอนบางแค ชั้น 2<br>ใกล้ MRT สถานีภาษีเจริญ</p>
+                </div>
+             </div>
+             <div class="w-full h-[1px] bg-stone/50"></div>
+             <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-full bg-cream flex items-center justify-center shrink-0">
+                   <iconify-icon icon="lucide:clock" class="text-acc-ink text-xl"></iconify-icon>
+                </div>
+                <div>
+                   <h4 class="font-medium text-ink mb-1">เวลาเปิด-ปิด</h4>
+                   <p class="text-[.95rem] text-ink-soft leading-snug">ร้านยังไม่ได้ประกาศเวลาทำการ<br>โปรดโทรสอบถามก่อนเดินทาง</p>
+                </div>
+             </div>
+             <div class="w-full h-[1px] bg-stone/50"></div>
+             <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-full bg-cream flex items-center justify-center shrink-0">
+                   <iconify-icon icon="lucide:car" class="text-acc-ink text-xl"></iconify-icon>
+                </div>
+                <div>
+                   <h4 class="font-medium text-ink mb-1">สิ่งอำนวยความสะดวก</h4>
+                   <p class="text-[.95rem] text-ink-soft leading-snug">มีที่จอดรถ · รับบัตรเครดิต</p>
+                </div>
+             </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scrolling Marquee -->
+    <section class="py-8 md:py-12 bg-cream overflow-hidden border-b border-stone">
+      <div class="flex whitespace-nowrap overflow-hidden no-scrollbar">
+        <div class="animate-marquee flex items-center gap-12 px-6">
+          <span class="text-[1.2rem] md:text-[1.5rem] font-medium text-ink/70 flex items-center gap-12">FLUFFY BROWS <span class="w-2 h-2 rounded-full bg-acc"></span></span>
+          <span class="text-[1.2rem] md:text-[1.5rem] font-medium text-ink/70 flex items-center gap-12">REAL STROKE <span class="w-2 h-2 rounded-full bg-acc"></span></span>
+          <span class="text-[1.2rem] md:text-[1.5rem] font-medium text-ink/70 flex items-center gap-12">OMBRE BROWS <span class="w-2 h-2 rounded-full bg-acc"></span></span>
+          <span class="text-[1.2rem] md:text-[1.5rem] font-medium text-ink/70 flex items-center gap-12">INNER LINER <span class="w-2 h-2 rounded-full bg-acc"></span></span>
+          <span class="text-[1.2rem] md:text-[1.5rem] font-medium text-ink/70 flex items-center gap-12">SOFT LINER <span class="w-2 h-2 rounded-full bg-acc"></span></span>
+          <span class="text-[1.2rem] md:text-[1.5rem] font-medium text-ink/70 flex items-center gap-12">RUSSIAN LIPS <span class="w-2 h-2 rounded-full bg-acc"></span></span>
+          <span class="text-[1.2rem] md:text-[1.5rem] font-medium text-ink/70 flex items-center gap-12">VELVET TINT LIPS <span class="w-2 h-2 rounded-full bg-acc"></span></span>
+        </div>
+        <!-- Duplicate for seamless loop -->
+        <div class="animate-marquee flex items-center gap-12 px-6">
+          <span class="text-[1.2rem] md:text-[1.5rem] font-medium text-ink/70 flex items-center gap-12">FLUFFY BROWS <span class="w-2 h-2 rounded-full bg-acc"></span></span>
+          <span class="text-[1.2rem] md:text-[1.5rem] font-medium text-ink/70 flex items-center gap-12">REAL STROKE <span class="w-2 h-2 rounded-full bg-acc"></span></span>
+          <span class="text-[1.2rem] md:text-[1.5rem] font-medium text-ink/70 flex items-center gap-12">OMBRE BROWS <span class="w-2 h-2 rounded-full bg-acc"></span></span>
+          <span class="text-[1.2rem] md:text-[1.5rem] font-medium text-ink/70 flex items-center gap-12">INNER LINER <span class="w-2 h-2 rounded-full bg-acc"></span></span>
+          <span class="text-[1.2rem] md:text-[1.5rem] font-medium text-ink/70 flex items-center gap-12">SOFT LINER <span class="w-2 h-2 rounded-full bg-acc"></span></span>
+          <span class="text-[1.2rem] md:text-[1.5rem] font-medium text-ink/70 flex items-center gap-12">RUSSIAN LIPS <span class="w-2 h-2 rounded-full bg-acc"></span></span>
+          <span class="text-[1.2rem] md:text-[1.5rem] font-medium text-ink/70 flex items-center gap-12">VELVET TINT LIPS <span class="w-2 h-2 rounded-full bg-acc"></span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Bento Grid -->
+    <section class="py-[96px] md:py-[128px] bg-paper">
+      <div class="max-w-wrap mx-auto px-[22px]">
+        <div class="max-w-[700px] mb-[48px] md:mb-[64px]">
+          <p class="eyebrow flex items-center gap-3 text-[.86rem] tracking-[.2em] text-acc-ink font-medium mb-[14px] uppercase">Services & Pricing</p>
+          <h2 class="text-[clamp(2rem,5vw,3.5rem)] font-semibold leading-[1.2] text-ink tracking-tight mb-4">
+            3 บริการหลัก<br>สวยมั่นใจ ทุกรายละเอียด
+          </h2>
+          <p class="text-ink-soft text-[1.15rem]">ราคาตามที่ร้านประกาศบนไลน์ทางการ (อาจมีการเปลี่ยนแปลง โปรดสอบถามร้านอีกครั้ง)</p>
+        </div>
+
+        <div class="grid gap-[24px] md:grid-cols-[1.2fr_1fr]">
+          <!-- Service 1: Brows (Large Landscape) -->
+          <div class="group relative overflow-hidden rounded-[28px] bg-stone/20 md:col-span-2 aspect-[16/9] md:aspect-[21/9]">
+            <img src="https://images.unsplash.com/photo-1758600587833-c07c5bda5c70?auto=format&fit=crop&w=1600&q=80" alt="Eyebrows" class="absolute inset-0 w-full h-full object-cover transition-transform duration-[1.5s] ease-out group-hover:scale-[1.03]">
+            <div class="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/20 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 right-0 p-[32px] md:p-[48px]">
+              <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+                <div>
+                  <span class="inline-block px-4 py-1.5 rounded-full bg-white/20 backdrop-blur-md text-white text-[.85rem] font-medium mb-4 border border-white/30 tracking-wider uppercase">Eyebrows</span>
+                  <h3 class="text-white text-[2rem] md:text-[2.5rem] font-semibold mb-2">สักคิ้ว</h3>
+                  <p class="text-white/80 text-[1.1rem] max-w-[500px]">Fluffy Brows, Real Stroke, Ombre และ 3D Ombre ใช้เวลาประมาณ 2 ชั่วโมง</p>
+                </div>
+                <div class="bg-white rounded-[20px] p-5 md:min-w-[200px] shrink-0 shadow-[0_10px_30px_rgba(0,0,0,0.1)]">
+                  <p class="text-ink-soft text-[.9rem] mb-1">เริ่มต้น</p>
+                  <p class="text-ink text-[1.5rem] font-semibold">7,900 <span class="text-[1rem] font-medium text-ink-soft">บาท</span></p>
+                  <a href="services.html" class="inline-flex items-center justify-center w-full mt-4 py-2.5 bg-ink text-white rounded-full text-[.95rem] font-medium hover:bg-acc-ink transition-colors" id="btn-book-brows">ดูรายละเอียด</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service 2: Eyes -->
+          <div class="group relative overflow-hidden rounded-[28px] bg-stone/20 aspect-[4/3] md:aspect-auto md:h-[480px]">
+            <img src="https://images.unsplash.com/photo-1577052963861-4bfa6359cdfc?auto=format&fit=crop&w=1000&q=80" alt="Eyeliner" class="absolute inset-0 w-full h-full object-cover transition-transform duration-[1.5s] ease-out group-hover:scale-[1.05]">
+            <div class="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/30 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 right-0 p-[32px]">
+              <span class="inline-block px-4 py-1.5 rounded-full bg-white/20 backdrop-blur-md text-white text-[.85rem] font-medium mb-4 border border-white/30 tracking-wider uppercase">Eyeliner</span>
+              <h3 class="text-white text-[1.8rem] font-semibold mb-2">สักขอบตา</h3>
+              <p class="text-white/80 text-[1.05rem] mb-6">Inner Liner, Eyeliner และ Soft Liner</p>
+              <div class="flex items-center justify-between">
+                <p class="text-white text-[1.25rem] font-semibold">8,000 <span class="text-[1rem] font-normal text-white/70">บาท</span></p>
+                <a href="services.html" class="w-12 h-12 rounded-full bg-white flex items-center justify-center text-ink hover:bg-cream transition-colors" aria-label="ดูรายละเอียดสักขอบตา" id="btn-view-eyes">
+                  <iconify-icon icon="lucide:arrow-right" class="text-xl"></iconify-icon>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service 3: Lips -->
+          <div class="group relative overflow-hidden rounded-[28px] bg-stone/20 aspect-[4/3] md:aspect-auto md:h-[480px]">
+             <img src="https://images.unsplash.com/photo-1731355771418-f10ab62c9f86?auto=format&fit=crop&w=1000&q=80" alt="Lips" class="absolute inset-0 w-full h-full object-cover transition-transform duration-[1.5s] ease-out group-hover:scale-[1.05]">
+             <div class="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/30 to-transparent"></div>
+             <div class="absolute bottom-0 left-0 right-0 p-[32px]">
+               <span class="inline-block px-4 py-1.5 rounded-full bg-white/20 backdrop-blur-md text-white text-[.85rem] font-medium mb-4 border border-white/30 tracking-wider uppercase">Lip Blush</span>
+               <h3 class="text-white text-[1.8rem] font-semibold mb-2">สักปาก</h3>
+               <p class="text-white/80 text-[1.05rem] mb-6">Nano Korea, Russian Lips และ Velvet Tint Lips</p>
+               <div class="flex items-center justify-between">
+                 <p class="text-white text-[1.25rem] font-semibold">9,900 <span class="text-[1rem] font-normal text-white/70">บาท</span></p>
+                 <a href="services.html" class="w-12 h-12 rounded-full bg-white flex items-center justify-center text-ink hover:bg-cream transition-colors" aria-label="ดูรายละเอียดสักปาก" id="btn-view-lips">
+                   <iconify-icon icon="lucide:arrow-right" class="text-xl"></iconify-icon>
+                 </a>
+               </div>
+             </div>
+           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How to Book (Wide Landscape Style) -->
+    <section class="py-[96px] md:py-[128px] bg-cream">
+      <div class="max-w-wrap mx-auto px-[22px]">
+        <div class="grid md:grid-cols-2 gap-[48px] md:gap-[80px] items-center">
+          <div class="order-2 md:order-1">
+            <p class="eyebrow flex items-center gap-3 text-[.86rem] tracking-[.2em] text-acc-ink font-medium mb-[14px] uppercase">Booking Process</p>
+            <h2 class="text-[clamp(2rem,5vw,3rem)] font-semibold leading-[1.2] text-ink tracking-tight mb-[2rem]">จองคิวง่าย ๆ ใน 3 ขั้นตอน</h2>
+            
+            <div class="flex flex-col gap-6 relative">
+               <!-- Connecting Line -->
+               <div class="hidden md:block absolute left-[28px] top-[40px] bottom-[40px] w-[1px] bg-stone"></div>
+
+               <!-- Step 1 -->
+               <div class="flex items-start gap-6 relative z-10">
+                  <div class="w-14 h-14 rounded-full bg-white border border-stone shadow-sm flex items-center justify-center shrink-0 text-acc-ink font-semibold text-xl">1</div>
+                  <div class="pt-3">
+                     <h3 class="text-ink text-[1.2rem] font-semibold mb-1">โทรสอบถามคิว</h3>
+                     <p class="text-ink-soft leading-relaxed">โทรปรึกษาและเลือกบริการที่สนใจ แจ้งวันและเวลาที่สะดวก</p>
+                  </div>
+               </div>
+               <!-- Step 2 -->
+               <div class="flex items-start gap-6 relative z-10">
+                  <div class="w-14 h-14 rounded-full bg-white border border-stone shadow-sm flex items-center justify-center shrink-0 text-acc-ink font-semibold text-xl">2</div>
+                  <div class="pt-3">
+                     <h3 class="text-ink text-[1.2rem] font-semibold mb-1">เข้ารับบริการตามนัด</h3>
+                     <p class="text-ink-soft leading-relaxed">ไปที่ร้านชั้น 2 ซีคอนบางแค (ใกล้ MRT ภาษีเจริญ) ตามเวลานัดหมาย</p>
+                  </div>
+               </div>
+               <!-- Step 3 -->
+               <div class="flex items-start gap-6 relative z-10">
+                  <div class="w-14 h-14 rounded-full bg-white border border-stone shadow-sm flex items-center justify-center shrink-0 text-acc-ink font-semibold text-xl">3</div>
+                  <div class="pt-3">
+                     <h3 class="text-ink text-[1.2rem] font-semibold mb-1">ชำระเงิน</h3>
+                     <p class="text-ink-soft leading-relaxed">สามารถชำระด้วยเงินสด หรือบัตรเครดิต Visa, Mastercard, JCB</p>
+                  </div>
+               </div>
+            </div>
+
+            <div class="flex flex-wrap gap-4 mt-[40px]">
+              <a href="tel:0863158211" class="inline-flex items-center justify-center gap-2 min-h-[56px] px-8 bg-ink hover:bg-acc-ink text-white rounded-full font-medium text-[1.1rem] transition-all duration-300 shadow-md" id="book-cta-call">
+                <iconify-icon icon="lucide:phone" class="text-lg"></iconify-icon>
+                086-315-8211
+              </a>
+              <a href="contact.html" class="inline-flex items-center justify-center gap-2 min-h-[56px] px-8 bg-white border border-stone hover:border-ink text-ink rounded-full font-medium text-[1.1rem] transition-all duration-300" id="book-cta-map">
+                แผนที่ & การเดินทาง
+              </a>
+            </div>
+          </div>
+
+          <div class="order-1 md:order-2">
+             <div class="relative rounded-[28px] overflow-hidden aspect-[4/3] shadow-[0_20px_40px_rgba(0,0,0,0.08)]">
+                <img src="https://images.unsplash.com/photo-1552693673-1bf958298935?auto=format&fit=crop&w=1200&q=80" alt="Facial treatment" class="w-full h-full object-cover">
+             </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-ink text-on-dark-soft py-[64px] pb-[40px] text-[.95rem] border-t border-ink-soft/30">
+    <div class="max-w-wrap mx-auto px-[22px]">
+       <div class="grid gap-[40px] md:grid-cols-[2fr_1fr_1fr] md:items-start mb-[48px]">
+         <div>
+           <img src="assets/logo.jpg" alt="K.Brow by The Beauty Art" class="h-[52px] w-auto rounded-[8px] bg-white p-1 opacity-90 mb-4">
+           <p class="max-w-[300px] text-on-dark-soft/80 leading-relaxed">ร้านสักคิ้ว สักขอบตา และสักปาก ชั้น 2 ซีคอนบางแค ให้บริการโดยผู้เชี่ยวชาญ</p>
+         </div>
+         <div>
+           <h4 class="text-white font-medium mb-4 text-[1.1rem]">ที่อยู่</h4>
+           <p class="text-on-dark-soft/80 leading-relaxed">607 หมู่ 9 ถ.เพชรเกษม<br>แขวงบางหว้า เขตภาษีเจริญ<br>กรุงเทพฯ 10160</p>
+         </div>
+         <div>
+           <h4 class="text-white font-medium mb-4 text-[1.1rem]">ติดต่อ</h4>
+           <p class="text-on-dark-soft/80 leading-relaxed">
+              โทร: <a href="tel:0863158211" class="text-white hover:text-acc transition-colors" id="footer-phone">086-315-8211</a><br>
+              เวลาทำการ: โทรสอบถาม
+           </p>
+         </div>
+       </div>
+       
+       <div class="pt-[32px] border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-[.85rem] text-[#9a918c]">
+          <p>© K.Brow by The Beauty Art</p>
+          <p>หน้านี้เป็นเว็บไซต์ตัวอย่าง จัดทำโดย uzismas · <a href="https://uzismas-portfolio.vercel.app/#contact" class="underline underline-offset-3 font-semibold hover:text-white transition-colors" id="footer-contact">ติดต่อผู้ดูแล</a></p>
+       </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Nav -->
+  <nav class="md:hidden fixed bottom-0 left-0 right-0 z-[45] grid grid-cols-2 gap-2.5 p-[10px_14px_calc(10px+env(safe-area-inset-bottom))] bg-white/95 backdrop-blur-[10px] border-t border-stone">
+    <a href="tel:0863158211" class="inline-flex items-center justify-center min-h-[50px] bg-ink hover:bg-acc-ink text-white rounded-full font-medium transition-colors" id="sticky-call">
+       <iconify-icon icon="lucide:phone" class="mr-2"></iconify-icon>
+       โทรจองคิว
+    </a>
+    <div aria-disabled="true" class="inline-flex items-center justify-center min-h-[50px] border border-ink text-ink rounded-full font-medium gap-2 cursor-default opacity-70">
+        <span class="w-[9px] h-[9px] rounded-full bg-[#06C755]"></span>แอดไลน์
+    </div>
+  </nav>
+
+<script src="main.js"></script>
+</body>
+</html>
