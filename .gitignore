@@ -10,3 +10,6 @@ SHOP-INFO.md
 NOTES.md
 _BRIEF.md
 .superdesign/
+
+.vercel
+.env*
